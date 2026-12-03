@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#231921">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="description" content="Brian Langum, Minneapolis senior designer. Brand systems, art direction, product interfaces and print.">
+<meta name="description" content="Brian Langum, Minneapolis-area senior designer. Brand systems, art direction, product interfaces and print.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://use.typekit.net/dde8oxs.css">
@@ -24,8 +24,8 @@
   color-scheme:light;
   --red:#E53C1B;      /* signal red */
   --ink:#231921;      /* plum black */
-  --bone:#F2ECE4;     /* paper */
-  --bone-2:#E8E0D5;   /* recessed paper */
+  --bone:#FDFAF5;     /* paper */
+  --bone-2:#F3EEE6;   /* recessed paper */
   --amber:#F39A4A;    /* gradient warm */
   --peach:#F6CDB0;    /* gradient light */
   --oxblood:#6E1A1F;  /* gradient deep */
@@ -84,9 +84,8 @@ img{display:block;max-width:100%}
 @media (max-width:640px){.metarow{grid-template-columns:1fr 1fr}.metarow span:nth-child(odd){text-align:left}.metarow span:nth-child(even){text-align:right}}
 .hero .wrap,.c-open .wrap,.next .wrap,.contact .wrap,.card{container-type:inline-size}
 /* display words shrink to fit their line: width / (letters x average letter width) */
-.name{position:relative;margin:clamp(48px,9vw,120px) 0 0;font-size:min(17.5rem,calc(100cqi / (7 * .8)));line-height:.8;display:flex;flex-direction:column}
-@media (max-width:640px){.name .script{left:50%!important;font-size:9.5vw!important}}
-.name .script{position:absolute;left:34%;top:50%;transform:translate(-50%,-50%) rotate(-7deg);font:400 clamp(2.5rem,8.6vw,8.25rem)/1 var(--script);color:var(--red);text-transform:none;letter-spacing:0;font-stretch:normal;white-space:nowrap;text-shadow:0 0 1px rgba(35,25,33,.25)}
+.name{position:relative;margin:clamp(72px,12vw,150px) 0 0;font-size:min(17.5rem,calc(100cqi / (7 * .8)));line-height:.8;display:flex;flex-direction:column}
+.name .script{position:absolute;left:.02em;top:0;transform:translateY(-82%);font:700 .385em/1 var(--script);color:var(--red);text-transform:none;letter-spacing:0;white-space:nowrap}
 .hero-foot{margin-top:clamp(40px,7vw,96px);display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:32px;align-items:end}
 .stack{list-style:none;margin:0;padding:0;font-size:0.8125rem;line-height:1.55;letter-spacing:.1em}
 .thesis{margin:0;max-width:30ch;font:400 clamp(1.5rem,2.6vw,2.125rem)/1.22 var(--serif);text-wrap:balance}
@@ -100,15 +99,15 @@ img{display:block;max-width:100%}
 
 /* Section labels */
 .section{padding-block:clamp(64px,9vw,120px) 0}
-.label{display:grid;grid-template-columns:auto 1fr auto;gap:20px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:40px}
+.label{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:end;border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:40px}
 .label h2{margin:0;font-size:clamp(2.75rem,7vw,6rem);line-height:.85}
 .label h2 i{font:italic 400 .86em/1 var(--serif);text-transform:none;letter-spacing:-.01em;font-stretch:normal}
 .label .mono{padding-bottom:6px;color:var(--dim)}
-@media (max-width:560px){.label{grid-template-columns:auto 1fr}.label .mono:last-child{display:none}}
+@media (max-width:560px){.label{grid-template-columns:1fr}.label .mono:last-child{display:none}}
 
 /* Work cards */
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,400px));gap:clamp(14px,4vw,56px)}
-@media (max-width:560px){.card .spread span:nth-child(3){display:none}.card .spread{letter-spacing:.02em}.card p{font-size:1rem}}
+@media (max-width:560px){.card .spread span:nth-child(2){display:none}.card .spread{letter-spacing:.02em}.card p{font-size:1rem}}
 .card{text-decoration:none;display:flex;flex-direction:column;gap:14px}
 .card .spread{display:flex;justify-content:space-between;gap:8px}
 .card .frame{overflow:hidden;aspect-ratio:770/1160;background:var(--bone-2)}
@@ -250,7 +249,7 @@ img{display:block;max-width:100%}
 <main id="home">
   <section class="hero field f-night" id="top">
     <div class="wrap">
-      <div class="metarow mono"><span>Portfolio, V.02</span><span>Minneapolis, MN</span><span>44.98° N, 93.27° W</span><span>MMXXVI</span></div>
+      <div class="metarow mono"><span>Portfolio</span><span>Maple Grove, MN</span><span>Open for work</span><span>MMXXVI</span></div>
       <h1 class="name g" aria-label="Brian Langum, Design and Direction">
         <span>Brian</span><span>Langum.</span>
         <em class="script" aria-hidden="true">Design &amp; Direction</em>
@@ -263,16 +262,16 @@ img{display:block;max-width:100%}
   </section>
 
   <section class="section wrap" id="work">
-    <header class="label"><span class="mono">(01)</span><h2 class="g">Selected <i>work</i></h2><span class="mono">Two case studies</span></header>
+    <header class="label"><h2 class="g">Selected <i>work</i></h2><span class="mono">Two case studies</span></header>
     <div class="cards">
       <a class="card" href="#irrigreen">
-        <div class="spread mono"><span>No.01</span><span>Smart irrigation</span><span>Brand system</span></div>
+        <div class="spread mono"><span>Smart irrigation</span><span>Brand system</span></div>
         <div class="frame"><img src="img/ig-branding-2.jpg" alt="Irrigreen smart sprinkler head spraying water, with the arc logo above"></div>
         <h3 class="g">Irrigreen</h3>
         <p>A company-wide brand and design system that every team builds from.</p>
       </a>
       <a class="card" href="#hidratespark">
-        <div class="spread mono"><span>No.02</span><span>Smart hydration</span><span>First design hire</span></div>
+        <div class="spread mono"><span>Smart hydration</span><span>First design hire</span></div>
         <div class="frame"><img src="img/hs-marketing-3.jpg" alt="HidrateSpark Drink Different poster with two glowing smart bottles on dark rock"></div>
         <h3 class="g">HidrateSpark</h3>
         <p>From the app to the box on the shelf, as the company's first designer.</p>
@@ -281,7 +280,7 @@ img{display:block;max-width:100%}
   </section>
 
   <section class="section wrap" aria-labelledby="practice-h">
-    <header class="label"><span class="mono">(02)</span><h2 class="g" id="practice-h">The <i>practice</i></h2><span class="mono">What I bring</span></header>
+    <header class="label"><h2 class="g" id="practice-h">The <i>practice</i></h2><span class="mono">What I bring</span></header>
     <div class="pgrid">
       <div><span class="mono">Brand</span><h3 class="g">Brand Design</h3><p>Identities, guidelines and the asset libraries that let a whole company stay on brand.</p></div>
       <div><span class="mono">Direction</span><h3 class="g">Art Direction</h3><p>Campaign concepts, photography direction and the call on what ships.</p></div>
@@ -291,16 +290,16 @@ img{display:block;max-width:100%}
   </section>
 
   <section class="section wrap" id="about">
-    <header class="label"><span class="mono">(03)</span><h2 class="g">About <i>Brian</i></h2><span class="mono">Minneapolis, MN</span></header>
+    <header class="label"><h2 class="g">About <i>Brian</i></h2><span class="mono">Maple Grove, MN</span></header>
     <div class="agrid">
       <figure class="portrait">
         <img src="img/brian.jpg" alt="Black and white portrait of Brian Langum in profile, wearing a dark corduroy jacket in front of framed photographs">
-        <figcaption class="mono"><span>Brian Langum</span><span>Minneapolis</span></figcaption>
+        <figcaption class="mono"><span>Brian Langum</span><span>Maple Grove, MN</span></figcaption>
       </figure>
       <div>
         <p class="lede">I design the systems that let a brand <i>speak in one voice</i>, whoever is holding the pen.</p>
         <div class="prose">
-          <p>I'm a Minneapolis designer with more than twelve years across agency and in-house teams. I started in production at Red Circle Agency, then moved through Sportsdigita and Schermer into in-house work, where I learned to own a brand end to end.</p>
+          <p>I'm a Minneapolis-area designer with more than twelve years across agency and in-house teams. I started in production at Red Circle Agency, then moved through Sportsdigita and Schermer into in-house work, where I learned to own a brand end to end.</p>
           <p>At HidrateSpark I was the first designer hired, and grew into Senior Designer while designing the app, the packaging and the store. At Irrigreen I partnered with the CMO to build the brand and a design system in Claude Design that sales, marketing, support and engineering all use on their own.</p>
           <p>When it helps, I bring AI into the process to explore directions faster. The finished work still comes together by hand in Figma and Adobe Creative Suite, where brand fit and quality are my call.</p>
         </div>
@@ -313,7 +312,7 @@ img{display:block;max-width:100%}
   </section>
 
   <section class="section wrap" id="resume">
-    <header class="label"><span class="mono">(04)</span><h2 class="g">The <i>résumé</i></h2><a class="mono" href="/resume/" style="padding-bottom:6px;color:var(--red)">Full résumé →</a></header>
+    <header class="label"><h2 class="g">The <i>résumé</i></h2><a class="mono" href="/resume/" style="padding-bottom:6px;color:var(--red)">Full résumé →</a></header>
     <article class="role"><h3 class="g">Irrigreen</h3><div><span class="title">Senior Designer</span><ul>
       <li>Partnered with the CMO to build the brand identity and a company-wide design system in Claude Design, used across D2C and B2B.</li>
       <li>Enabled sales to build on-brand PowerPoint and Figma Slides decks on their own.</li>
@@ -359,7 +358,7 @@ img{display:block;max-width:100%}
       <a class="btn mono" href="https://www.linkedin.com/in/blangum" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn mono" href="https://dribbble.com/blangum" target="_blank" rel="noopener">Dribbble</a>
     </div>
-    <div class="foot mono"><span>© MMXXVI Brian Langum</span><span>Minneapolis, Minnesota</span></div>
+    <div class="foot mono"><span>© MMXXVI Brian Langum</span><span>Maple Grove, Minnesota</span></div>
   </div>
 </section>
 
@@ -460,7 +459,7 @@ function renderCase(key){
   for(const ch of c.chapters){
     if(ch.aside){out+=`<div class="aside field f-night"><div class="in"><div class="sig" aria-hidden="true">Process</div><div><h4 class="mono">${ch.aside.h}</h4><p>${ch.aside.p}</p></div></div></div>`;continue}
     k++;
-    out+=`<section class="chapter"><div class="chead"><div><span class="mono">Ch.${String(k).padStart(2,'0')}</span><h3 class="g">${ch.h}</h3></div><p>${ch.p}</p></div>
+    out+=`<section class="chapter"><div class="chead"><div><h3 class="g">${ch.h}</h3></div><p>${ch.p}</p></div>
       <div class="gallery">${ch.rows.map(r=>row(r,c.title)).join('')}</div></section>`;
   }
   out+=`</div><a class="next field f-ink" href="#${c.next}"><div class="wrap"><span class="mono">Next case study →</span><b class="g" style="--n:${n.title.length}">${n.title}</b></div></a>`;
